@@ -9,7 +9,7 @@
 
 [Right] Close claw
 ### Face buttons:
-[A]
+[A] Forwards
 
 [B] Close claw
 
@@ -38,13 +38,13 @@
 
 [Right] Close claw
 ### Face buttons:
-[A] 
+[A] Spool arm winch down
 
 [B] Open right claw
 
 [X] Open left claw
 
-[Y] 
+[Y] Spool arm winch up
 ### Shoulder buttons:
 [LB] Gear up
 
